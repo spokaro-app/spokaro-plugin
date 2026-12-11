@@ -1,0 +1,21 @@
+{
+  "name": "spokaro",
+  "displayName": "Spokaro",
+  "version": "1.0.0",
+  "description": "Practice for the speaking part of the CELPIP-General test, in Claude: a practice task for the task you choose, with its real timing, and what to work on in an answer you give, by the four things the test marks. No sign-in.",
+  "author": {
+    "name": "Spokaro",
+    "email": "hello@spokaro.com",
+    "url": "https://spokaro.com"
+  },
+  "homepage": "https://spokaro.com/about/#connector",
+  "privacyPolicyUrl": "https://spokaro.com/privacy/",
+  "repository": "https://github.com/spokaro-app/spokaro-plugin",
+  "license": "MIT",
+  "keywords": [
+    "celpip",
+    "celpip speaking",
+    "speaking test practice",
+    "english speaking practice"
+  ]
+}

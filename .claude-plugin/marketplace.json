@@ -1,0 +1,18 @@
+{
+  "name": "spokaro",
+  "owner": {
+    "name": "Spokaro",
+    "email": "hello@spokaro.com"
+  },
+  "metadata": {
+    "description": "Spokaro's plugin for Claude: practice for the speaking part of the CELPIP-General test, from Spokaro's own practice tasks and its notes on the test's format."
+  },
+  "plugins": [
+    {
+      "name": "spokaro",
+      "source": "./",
+      "description": "A CELPIP speaking practice task with its real timing, and what to work on in an answer, by the four things the test marks.",
+      "version": "1.0.0"
+    }
+  ]
+}
